@@ -1,0 +1,4 @@
+# Only Laya needs installing. The Jev scripts use Python's built-in libraries.
+# Pinned to the versions this tutorial was tested with: lib/laya/load.py reaches into vegaml's internals.
+laya[vision]==0.5.13
+vegaml==0.20.8

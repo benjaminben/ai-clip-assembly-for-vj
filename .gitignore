@@ -1,0 +1,25 @@
+# Secrets: keep the example, never the real key
+.env
+.env.*
+!.env.example
+
+# Python environment and caches
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+
+# Your own footage and everything the scripts make from it
+sources/
+my_footage/
+out/
+*-shots/
+*-clips/
+clips.xml
+
+# Machine and editor files
+.DS_Store
+.claude/
+.idea/
+.vscode/

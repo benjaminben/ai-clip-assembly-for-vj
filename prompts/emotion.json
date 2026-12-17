@@ -1,0 +1,11 @@
+{
+ "emotion": {
+  "type": "choice",
+  "instructions": "Which feeling do the people in `frame` show?",
+  "criteria": {
+   "anger": "Anger or aggression: shouting, glaring, threatening, fighting or attacking.",
+   "joy": "Joy or love: smiling, laughing, celebrating, hugging, kissing or tenderness.",
+   "neither": "No one is visible, or no clear anger or joy shows."
+  }
+ }
+}

@@ -1,0 +1,11 @@
+{
+ "framing": {
+  "type": "choice",
+  "instructions": "Is `frame` a view of a landscape or of people?",
+  "criteria": {
+   "landscape": "A scene with no people, or any people are so small they are part of the scenery.",
+   "people": "One or more people are the focus of the shot.",
+   "neither": "Neither of these, for example a close view of an object, text or a graphic."
+  }
+ }
+}

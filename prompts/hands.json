@@ -1,0 +1,6 @@
+{
+ "hands": {
+  "type": "noul",
+  "instructions": "Does `frame` depict at least one human hand, with no visible human faces?"
+ }
+}
